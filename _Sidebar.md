@@ -18,6 +18,7 @@
 - [Starting a session](Starting-a-Session)
 - [Session conversation](Session-Conversation)
 - [Free agents](Free-Agents)
+- [Local models](Local-Models)
 - [Extra agents and subagents](Extra-Agents-and-Subagents)
 - [Artifacts](Artifacts)
 - [Automations](Automations)
